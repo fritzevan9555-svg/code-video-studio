@@ -1,0 +1,213 @@
+{
+ "_note": "The Pink Panthers test edit. Paths are relative to this file. in/out come from words.json (cut in the gaps between words).",
+ "voiceover": "vo/voiceover_paced.wav",
+ "music": "music/track.mp3",
+ "music_volume": 0.2,
+ "clip_volume": 0.16,
+ "letterbox": true,
+ "shots": [
+  {
+   "file": "clips/shot01.mp4",
+   "in": 0.0,
+   "out": 3.1
+  },
+  {
+   "file": "clips/shot02.mp4",
+   "in": 3.1,
+   "out": 8.4,
+   "align": "end"
+  },
+  {
+   "file": "clips/shot03.mp4",
+   "in": 8.4,
+   "out": 12.9
+  },
+  {
+   "file": "clips/shot04.mp4",
+   "in": 12.9,
+   "out": 15.9,
+   "align": "end"
+  },
+  {
+   "file": "clips/shot05.mp4",
+   "in": 15.9,
+   "out": 19.95,
+   "align": "end"
+  },
+  {
+   "file": "clips/shot06.mp4",
+   "in": 19.95,
+   "out": 23.0
+  },
+  {
+   "file": "clips/shot07.mp4",
+   "in": 23.0,
+   "out": 27.9
+  },
+  {
+   "file": "cards/card_route.mp4",
+   "in": 27.9,
+   "out": 30.6
+  },
+  {
+   "file": "clips/shot09.mp4",
+   "in": 30.6,
+   "out": 35.6
+  },
+  {
+   "file": "clips/shot10.mp4",
+   "in": 35.6,
+   "out": 38.4
+  },
+  {
+   "file": "clips/shot11.mp4",
+   "in": 38.4,
+   "out": 42.4
+  },
+  {
+   "file": "cards/card_evidence.mp4",
+   "in": 42.4,
+   "out": 45.7
+  },
+  {
+   "file": "cards/card_title.mp4",
+   "in": 45.7,
+   "out": 48.6
+  },
+  {
+   "file": "cards/card_dots.mp4",
+   "in": 48.6,
+   "out": 57.0
+  },
+  {
+   "file": "clips/shot15.mp4",
+   "in": 57.0,
+   "out": 60.4
+  },
+  {
+   "file": "clips/shot16.mp4",
+   "in": 60.4,
+   "out": 65.5
+  },
+  {
+   "file": "clips/shot17.mp4",
+   "in": 65.5,
+   "out": 68.0
+  },
+  {
+   "file": "cards/card_region.mp4",
+   "in": 68.0,
+   "out": 71.4
+  },
+  {
+   "file": "clips/shot19.mp4",
+   "in": 71.4,
+   "out": 73.6
+  },
+  {
+   "file": "clips/shot20.mp4",
+   "in": 73.6,
+   "out": 77.9,
+   "fade_out": true
+  }
+ ],
+ "sfx": [
+  {
+   "file": "sfx/paper_slide.wav",
+   "at": 27.92,
+   "peak_db": -14,
+   "hit_at": 0.169
+  },
+  {
+   "file": "sfx/push_pin.wav",
+   "at": 28.0,
+   "peak_db": -16,
+   "hit_at": 0.096
+  },
+  {
+   "file": "sfx/push_pin.wav",
+   "at": 28.6,
+   "peak_db": -16,
+   "hit_at": 0.096
+  },
+  {
+   "file": "sfx/push_pin.wav",
+   "at": 29.68,
+   "peak_db": -15,
+   "hit_at": 0.096
+  },
+  {
+   "file": "sfx/photo_drop.wav",
+   "at": 42.42,
+   "peak_db": -13,
+   "hit_at": 0.027
+  },
+  {
+   "file": "sfx/push_pin.wav",
+   "at": 42.82,
+   "peak_db": -16,
+   "hit_at": 0.096
+  },
+  {
+   "file": "sfx/push_pin.wav",
+   "at": 43.12,
+   "peak_db": -16,
+   "hit_at": 0.096
+  },
+  {
+   "file": "sfx/stamp.wav",
+   "at": 46.3,
+   "peak_db": -7,
+   "hit_at": 0.001
+  },
+  {
+   "file": "sfx/paper_slide.wav",
+   "at": 48.62,
+   "peak_db": -14,
+   "hit_at": 0.169
+  },
+  {
+   "file": "sfx/push_pin.wav",
+   "at": 53.95,
+   "peak_db": -15,
+   "hit_at": 0.096
+  },
+  {
+   "file": "sfx/push_pin.wav",
+   "at": 55.14,
+   "peak_db": -15,
+   "hit_at": 0.096
+  },
+  {
+   "file": "sfx/push_pin.wav",
+   "at": 56.22,
+   "peak_db": -15,
+   "hit_at": 0.096
+  },
+  {
+   "file": "sfx/paper_slide.wav",
+   "at": 68.02,
+   "peak_db": -14,
+   "hit_at": 0.169
+  },
+  {
+   "file": "sfx/push_pin.wav",
+   "at": 68.22,
+   "peak_db": -17,
+   "hit_at": 0.096
+  },
+  {
+   "file": "sfx/push_pin.wav",
+   "at": 70.02,
+   "peak_db": -15,
+   "hit_at": 0.096
+  },
+  {
+   "file": "sfx/push_pin.wav",
+   "at": 70.62,
+   "peak_db": -15,
+   "hit_at": 0.096
+  }
+ ],
+ "out": "render/final.mp4"
+}

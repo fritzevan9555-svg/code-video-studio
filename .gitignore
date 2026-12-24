@@ -1,0 +1,9 @@
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Runtime caches / future project outputs (anchored or safe patterns)
+__pycache__/
+*.pyc
+node_modules/
+.venv/

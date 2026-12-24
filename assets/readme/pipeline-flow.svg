@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 180" width="1200" height="180" role="img" aria-label="Production Pipeline Flow: Brief, Research and Beat Grid, Build in Code, Automated QA, Render and Mix">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#090d16"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="stepBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f43f5e"/>
+      <stop offset="33%" stop-color="#f97316"/>
+      <stop offset="66%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="180" rx="18" fill="url(#bg)" stroke="#1e293b" stroke-width="1.5"/>
+  <rect x="40" y="28" width="1120" height="3" rx="1.5" fill="url(#stepBar)" opacity="0.65"/>
+
+  <!-- Step 1 -->
+  <g transform="translate(40, 50)">
+    <rect width="204" height="100" rx="12" fill="#111827" stroke="#334155" stroke-width="1"/>
+    <circle cx="24" cy="24" r="10" fill="#f43f5e" fill-opacity="0.2" stroke="#f43f5e" stroke-width="1.3"/>
+    <text x="24" y="28" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" font-weight="700" fill="#fda4af">1</text>
+    <text x="44" y="28" font-family="Inter, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#f8fafc">Brief &amp; Route</text>
+    <text x="14" y="54" font-family="Inter, -apple-system, sans-serif" font-size="11.5" fill="#94a3b8">Pick story, format, aspect</text>
+    <text x="14" y="70" font-family="Inter, -apple-system, sans-serif" font-size="11.5" fill="#94a3b8">ratio &amp; active kit rules</text>
+    <text x="14" y="88" font-family="ui-monospace, monospace" font-size="9.5" fill="#fb7185">code-video-studio router</text>
+  </g>
+  <path d="M250 100 L264 100 M259 95 L264 100 L259 105" stroke="#475569" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Step 2 -->
+  <g transform="translate(269, 50)">
+    <rect width="204" height="100" rx="12" fill="#111827" stroke="#334155" stroke-width="1"/>
+    <circle cx="24" cy="24" r="10" fill="#f97316" fill-opacity="0.2" stroke="#f97316" stroke-width="1.3"/>
+    <text x="24" y="28" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" font-weight="700" fill="#fdba74">2</text>
+    <text x="44" y="28" font-family="Inter, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#f8fafc">Plan &amp; Beat Grid</text>
+    <text x="14" y="54" font-family="Inter, -apple-system, sans-serif" font-size="11.5" fill="#94a3b8">Fact-checked script, VO</text>
+    <text x="14" y="70" font-family="Inter, -apple-system, sans-serif" font-size="11.5" fill="#94a3b8">timestamps &amp; storyboard</text>
+    <text x="14" y="88" font-family="ui-monospace, monospace" font-size="9.5" fill="#fbbf24">timeline.json · words.json</text>
+  </g>
+  <path d="M479 100 L493 100 M488 95 L493 100 L488 105" stroke="#475569" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Step 3 -->
+  <g transform="translate(498, 50)">
+    <rect width="204" height="100" rx="12" fill="#111827" stroke="#334155" stroke-width="1"/>
+    <circle cx="24" cy="24" r="10" fill="#fbbf24" fill-opacity="0.2" stroke="#fbbf24" stroke-width="1.3"/>
+    <text x="24" y="28" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" font-weight="700" fill="#fde68a">3</text>
+    <text x="44" y="28" font-family="Inter, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#f8fafc">Build in Code</text>
+    <text x="14" y="54" font-family="Inter, -apple-system, sans-serif" font-size="11.5" fill="#94a3b8">Pure frame(t) scenes:</text>
+    <text x="14" y="70" font-family="Inter, -apple-system, sans-serif" font-size="11.5" fill="#94a3b8">Canvas · Remotion · Blender</text>
+    <text x="14" y="88" font-family="ui-monospace, monospace" font-size="9.5" fill="#fde68a">deterministic · seeded PRNG</text>
+  </g>
+  <path d="M708 100 L722 100 M717 95 L722 100 L717 105" stroke="#475569" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Step 4 -->
+  <g transform="translate(727, 50)">
+    <rect width="204" height="100" rx="12" fill="#111827" stroke="#334155" stroke-width="1"/>
+    <circle cx="24" cy="24" r="10" fill="#38bdf8" fill-opacity="0.2" stroke="#38bdf8" stroke-width="1.3"/>
+    <text x="24" y="28" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" font-weight="700" fill="#7dd3fc">4</text>
+    <text x="44" y="28" font-family="Inter, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#f8fafc">Visual &amp; Layout QA</text>
+    <text x="14" y="54" font-family="Inter, -apple-system, sans-serif" font-size="11.5" fill="#94a3b8">Contact sheets, stills,</text>
+    <text x="14" y="70" font-family="Inter, -apple-system, sans-serif" font-size="11.5" fill="#94a3b8">crop &amp; exposure checks</text>
+    <text x="14" y="88" font-family="ui-monospace, monospace" font-size="9.5" fill="#38bdf8">qa.mjs · exposure_check.py</text>
+  </g>
+  <path d="M937 100 L951 100 M946 95 L951 100 L946 105" stroke="#475569" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Step 5 -->
+  <g transform="translate(956, 50)">
+    <rect width="204" height="100" rx="12" fill="#111827" stroke="#334155" stroke-width="1"/>
+    <circle cx="24" cy="24" r="10" fill="#10b981" fill-opacity="0.2" stroke="#10b981" stroke-width="1.3"/>
+    <text x="24" y="28" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" font-weight="700" fill="#6ee7b7">5</text>
+    <text x="44" y="28" font-family="Inter, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#f8fafc">Score, Mux &amp; Ship</text>
+    <text x="14" y="54" font-family="Inter, -apple-system, sans-serif" font-size="11.5" fill="#94a3b8">Ducked music, SFX cues,</text>
+    <text x="14" y="70" font-family="Inter, -apple-system, sans-serif" font-size="11.5" fill="#94a3b8">1080p master + share copy</text>
+    <text x="14" y="88" font-family="ui-monospace, monospace" font-size="9.5" fill="#34d399">-14 LUFS · H.264 / MP4</text>
+  </g>
+</svg>

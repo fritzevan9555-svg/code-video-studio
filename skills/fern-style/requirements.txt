@@ -1,0 +1,4 @@
+faster-whisper
+cairocffi
+pillow
+numpy

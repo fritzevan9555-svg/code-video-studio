@@ -1,0 +1,20 @@
+# Pollo prompts: 12 pieces, 7 credits each, 84 total
+Model: GPT Image 2.6 · 2K · quality high · transparent background. Everything is then halftoned and scissor-cut by scripts/prep.py so it matches the 1911 photos.
+
+**Shared ending on every prompt (STYLE):**
+> Black-and-white press photograph taken in Paris in 1911 on a glass-plate camera: slightly soft focus, visible grain, strong contrast, flat daylight. Isolated on a fully transparent background with clean edges and no ground shadow. Nothing cropped off by the frame. No text, no border, no colour.
+
+1. **hands** (3:2) A man's two hands reaching in from the lower right corner, wrists in the loose white cotton sleeves of a workman's smock. Both hands pinch the edge of an invisible sheet between thumb and fingers, knuckles tense, mid-pull toward the lower left. The space between each thumb and its fingers is clearly open. Hands and sleeves only.
+2. **crowd-a** (3:2) Four separate people standing side by side with wide empty gaps between them, seen directly from behind, full figure head to shoe: a stout man in a black bowler and long overcoat, a woman in a wide feathered hat and dark walking dress, a tall man in a top hat, a boy of about ten in a flat cap and short trousers. No faces visible.
+3. **crowd-b** (3:2) Four separate people standing side by side with wide empty gaps between them, seen directly from behind, full figure head to shoe: a woman in a straw boater and white blouse, an old man with a cane and a soft felt hat, a nurse in a white headscarf and apron, a young man in a straw boater and light summer suit. No faces visible.
+4. **crowd-c** (3:2) Four separate people standing side by side with wide empty gaps between them, seen directly from behind, full figure head to shoe: a mother with a small girl on her shoulders, a man lifting his bowler to scratch his head, a woman with a large open white parasol, a railway porter in a peaked cap. No faces visible.
+5. **plumber** (2:3) A friendly middle-aged Paris plumber, full figure in side profile facing right: thick moustache, flat cap, worn canvas jacket, leather tool bag on his shoulder, one arm stretched forward holding iron pliers at waist height as if turning a door handle.
+6. **door** (2:3) A tall, heavy, closed wooden service door in an old French palace, seen exactly straight on, carved panels, iron hinges, with one large iron keyhole plate at mid-height and an empty spindle hole where the doorknob is missing.
+7. **police** (3:2) Two Paris police officers of 1911 in dark caped uniforms and flat-topped kepi caps, full figure, standing apart from each other: one writes in a small notebook, the other scratches his chin and looks the wrong way, puzzled.
+8. **trunk** (3:2) An old, scuffed wooden travelling trunk with iron corners, lid fully open, seen from the front and slightly above. The inside is empty and dark, and its thin wooden false bottom is tilted up on one side, showing a flat hidden space underneath.
+9. **room** (16:9) A small, poor one-room Paris lodging in 1911, seen exactly straight on like a stage set: peeling flowered wallpaper, iron bed on the left, bare wooden table and chair in the centre, small stove, one window on the right, wide floorboards. No people. Fill the frame edge to edge, opaque background.
+10. **cubist** (3:4) An original cubist portrait of an invented man, not a real person: face broken into sharp overlapping planes, one eye seen from the front and one from the side, nose in profile, built from cut pieces of newspaper, wood-grain paper and charcoal lines on card.
+11. **photographer** (2:3) A 1911 studio photographer, full figure in side profile facing left, bent under the black cloth of a large wooden plate camera on a tripod, one hand raised high holding a flash-powder tray.
+12. **guard** (2:3) An elderly 1911 museum guard with a white moustache, dark uniform coat with brass buttons and a peaked cap, sitting on a plain wooden chair facing the viewer, arms folded, fast asleep with his chin on his chest.
+
+(9 and 10 swap the "isolated on transparent" sentence for a full-frame picture; 10 also drops the photograph wording.)

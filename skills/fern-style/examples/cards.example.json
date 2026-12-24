@@ -1,0 +1,67 @@
+{
+  "_note": "Times are seconds from the start of each card. Photo paths are relative to this file. These are the 5 cards from the Pink Panthers test video. background: concrete or oldpaper6.",
+  "cards": [
+    {
+      "name": "card_route",
+      "type": "route_map",
+      "duration": 2.7,
+      "background": "concrete",
+      "extent": [-14, 62, 18, 60],
+      "from": {"label": "DUBAI", "lon": 55.27, "lat": 25.20, "at": 0.0},
+      "to": {"label": "LONDON", "lon": -0.13, "lat": 51.51, "at": 1.76},
+      "corner": {"label": "MAY 2003", "at": 0.68}
+    },
+    {
+      "name": "card_evidence",
+      "type": "evidence",
+      "duration": 3.3,
+      "background": "oldpaper6",
+      "photo": "stills/still_jar.png",
+      "side_photo": "stills/still_bathroom.png",
+      "tag": {"text": "EVIDENCE\nJAR OF FACE CREAM\nBLUE DIAMOND RING\nLONDON, 2003", "at": 0.7},
+      "label": {"text": "BAYSWATER APARTMENT", "at": 0.4}
+    },
+    {
+      "name": "card_title",
+      "type": "title_board",
+      "duration": 2.9,
+      "background": "concrete",
+      "photos": ["stills/still_statue_men.png", "stills/still_red_smash.png", "stills/still_red_group.png"],
+      "title": "\"PINK PANTHERS\"",
+      "at": 0.6
+    },
+    {
+      "name": "card_dots",
+      "type": "dots_map",
+      "duration": 8.4,
+      "background": "concrete",
+      "extent": [-25, 150, -5, 66],
+      "count_label": "LINKED ROBBERIES",
+      "count": 300,
+      "count_from": 0.4,
+      "count_to": 4.3,
+      "hubs": [[2.35, 48.86, 40], [-0.13, 51.51, 30], [7.42, 43.74, 26], [6.14, 46.2, 26], [8.54, 47.37, 20], [11.58, 48.14, 18],
+               [12.5, 41.9, 14], [4.9, 52.37, 12], [-3.7, 40.4, 12], [13.4, 52.5, 12], [16.37, 48.2, 10], [9.19, 45.46, 12],
+               [55.27, 25.2, 16], [51.53, 25.29, 8], [139.69, 35.69, 12], [135.5, 34.69, 6], [114.17, 22.3, 6], [2.17, 41.39, 10]],
+      "cities": [
+        {"label": "TOKYO", "lon": 139.69, "lat": 35.69, "at": 5.35, "anchor": [1, 1], "offset": [-30, -30]},
+        {"label": "MONACO", "lon": 7.42, "lat": 43.74, "at": 6.54, "anchor": [1, 0], "offset": [-40, 30]},
+        {"label": "GENEVA", "lon": 6.14, "lat": 46.2, "at": 7.62, "anchor": [0, 1], "offset": [36, -34]}
+      ]
+    },
+    {
+      "name": "card_region",
+      "type": "region_map",
+      "duration": 3.4,
+      "background": "oldpaper6",
+      "extent": [10.5, 29.5, 38.5, 48.2],
+      "highlight": ["Republic of Serbia", "Serbia", "Montenegro"],
+      "highlight_at": 1.66,
+      "labels": [
+        {"text": "SERBIA", "lon": 20.8, "lat": 44.0, "at": 2.02, "side": "right"},
+        {"text": "MONTENEGRO", "lon": 19.25, "lat": 42.75, "at": 2.62, "side": "left"}
+      ],
+      "corner": {"label": "1990s", "at": 0.2}
+    }
+  ]
+}

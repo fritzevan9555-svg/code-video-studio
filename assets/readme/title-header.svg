@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="1200" height="220" role="img" aria-label="Code Video Studio: 10 Complete Kits, 32 Skills, 1 Unified Plugin">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d16"/>
+      <stop offset="55%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="16%" cy="50%" r="42%">
+      <stop offset="0%" stop-color="#f43f5e" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#f43f5e" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="88%" cy="35%" r="36%">
+      <stop offset="0%" stop-color="#f97316" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#f97316" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f43f5e"/>
+      <stop offset="52%" stop-color="#f97316"/>
+      <stop offset="100%" stop-color="#fbbf24"/>
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="68%" stop-color="#f1f5f9"/>
+      <stop offset="100%" stop-color="#cbd5e1"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="220" rx="20" fill="url(#bg)"/>
+  <rect width="1200" height="220" rx="20" fill="url(#glow1)"/>
+  <rect width="1200" height="220" rx="20" fill="url(#glow2)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="218.5" rx="19.25" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+
+  <!-- Subtle film-strip sprocket marks along right edge -->
+  <g fill="#1e293b" opacity="0.55">
+    <rect x="1166" y="24" width="14" height="10" rx="2.5"/>
+    <rect x="1166" y="50" width="14" height="10" rx="2.5"/>
+    <rect x="1166" y="76" width="14" height="10" rx="2.5"/>
+    <rect x="1166" y="102" width="14" height="10" rx="2.5"/>
+    <rect x="1166" y="128" width="14" height="10" rx="2.5"/>
+    <rect x="1166" y="154" width="14" height="10" rx="2.5"/>
+    <rect x="1166" y="180" width="14" height="10" rx="2.5"/>
+  </g>
+
+  <!-- Brand emblem -->
+  <g transform="translate(52, 54)">
+    <rect x="0" y="0" width="112" height="112" rx="26" fill="#0b1120" stroke="#334155" stroke-width="2"/>
+    <rect x="14" y="18" width="84" height="14" rx="5" fill="#1e293b"/>
+    <path d="M22 18 L31 18 L24 32 L15 32 Z" fill="#f8fafc" opacity="0.9"/>
+    <path d="M40 18 L49 18 L42 32 L33 32 Z" fill="#f8fafc" opacity="0.9"/>
+    <path d="M58 18 L67 18 L60 32 L51 32 Z" fill="#f8fafc" opacity="0.9"/>
+    <path d="M76 18 L85 18 L78 32 L69 32 Z" fill="url(#accent)"/>
+    <path d="M94 18 L98 18 L98 28 L92 32 L87 32 Z" fill="url(#accent)"/>
+    <path d="M34 50 L20 64 L34 78" fill="none" stroke="#f8fafc" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M78 50 L92 64 L78 78" fill="none" stroke="#f8fafc" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M47 48 L71 64 L47 80 Z" fill="url(#accent)"/>
+    <rect x="18" y="92" width="76" height="6" rx="3" fill="#334155"/>
+    <rect x="18" y="92" width="46" height="6" rx="3" fill="url(#accent)"/>
+    <circle cx="64" cy="95" r="4.5" fill="#f8fafc"/>
+  </g>
+
+  <!-- Title & eyebrow -->
+  <g transform="translate(194, 62)">
+    <rect x="0" y="0" width="218" height="24" rx="12" fill="#f43f5e" fill-opacity="0.14" stroke="#f43f5e" stroke-opacity="0.45" stroke-width="1"/>
+    <circle cx="14" cy="12" r="3.5" fill="#fb7185"/>
+    <text x="26" y="16" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" letter-spacing="1.4" fill="#fda4af">UNIFIED ANTIGRAVITY PLUGIN</text>
+
+    <text x="0" y="76" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="56" font-weight="800" letter-spacing="-1.6" fill="url(#titleGrad)">Code Video Studio</text>
+
+    <text x="2" y="106" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="400" fill="#94a3b8">Every frame, camera move, transition, score, and documentary board — engineered in code.</text>
+  </g>
+
+  <!-- KPI pill strip (right side) -->
+  <g transform="translate(888, 60)">
+    <rect x="0" y="0" width="246" height="100" rx="14" fill="#0b1120" fill-opacity="0.82" stroke="#1e293b" stroke-width="1.2"/>
+    <text x="26" y="39" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="28" font-weight="800" fill="#f8fafc">10</text>
+    <text x="26" y="57" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" letter-spacing="1" fill="#64748b">KITS</text>
+
+    <line x1="84" y1="22" x2="84" y2="78" stroke="#1e293b" stroke-width="1.2"/>
+
+    <text x="106" y="39" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="28" font-weight="800" fill="#fb7185">32</text>
+    <text x="106" y="57" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" letter-spacing="1" fill="#64748b">SKILLS</text>
+
+    <line x1="168" y1="22" x2="168" y2="78" stroke="#1e293b" stroke-width="1.2"/>
+
+    <text x="190" y="39" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="28" font-weight="800" fill="#fbbf24">1</text>
+    <text x="190" y="57" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" letter-spacing="1" fill="#64748b">BUNDLE</text>
+
+    <rect x="26" y="72" width="194" height="5" rx="2.5" fill="#1e293b"/>
+    <rect x="26" y="72" width="194" height="5" rx="2.5" fill="url(#accent)" opacity="0.9"/>
+    <text x="26" y="90" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" fill="#64748b">2,401 FILES · ZERO DETAILS DROPPED</text>
+  </g>
+
+  <!-- Accent bottom bar -->
+  <rect x="52" y="198" width="1082" height="3" rx="1.5" fill="url(#accent)" opacity="0.72"/>
+</svg>

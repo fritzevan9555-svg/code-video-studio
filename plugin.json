@@ -1,0 +1,16 @@
+{
+  "name": "code-video-studio",
+  "displayName": "Code Video Studio",
+  "version": "1.0.0",
+  "description": "Unified programmatic video and documentary studio combining 10 complete kits: Every Frame is Code (Canvas/WebGL/Three.js/GLSL), Video Shotcraft (125 shot cards & demos), Marketing Videos, Cinematic Video, Video Motion Craft, Motion Lab (Remotion/GSAP/Motion Canvas/Satori), ESCAPEMENT (Blender Python), Big Wiz evidence-board documentary, Fern-style documentary, and Paper Collage Film (3D Three.js cut-out explainers).",
+  "logo": "assets/logo.svg",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/fritzevan9555-svg/code-video-studio.git"
+  },
+  "suggestedPrompts": [
+    "Build a cinematic product launch video using Code Video Studio",
+    "Create an evidence-board or fern-style documentary from a true story",
+    "Make a code-drawn Three.js, Canvas, or Blender Python film rendered to MP4"
+  ]
+}
