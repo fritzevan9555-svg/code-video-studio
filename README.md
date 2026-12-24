@@ -9,6 +9,7 @@
   <img src="https://img.shields.io/badge/Skills-32%20Indexed-f97316?style=flat-square&labelColor=0f172a" alt="32 Skills" />
   <img src="https://img.shields.io/badge/Files-2%2C401%20Intact-fbbf24?style=flat-square&labelColor=0f172a" alt="2,401 Files Intact" />
   <img src="https://img.shields.io/badge/Engines-Remotion%20%C2%B7%20Three.js%20%C2%B7%20Canvas%20%C2%B7%20Blender-38bdf8?style=flat-square&labelColor=0f172a" alt="Engines" />
+  <img src="https://img.shields.io/badge/Agents-Antigravity%20%C2%B7%20Claude%20%C2%B7%20Codex%20%C2%B7%20OpenCode%20%C2%B7%20Gemini-a78bfa?style=flat-square&labelColor=0f172a" alt="Multi-Agent" />
   <img src="https://img.shields.io/badge/Visibility-Private%20Bundle-10b981?style=flat-square&labelColor=0f172a" alt="Private Bundle" />
 </p>
 
@@ -28,7 +29,7 @@
 
 <img src="assets/readme/hero-banner.jpg" alt="Code Video Studio — cinematic key art blending timeline tracks, 3D camera frustum, clockwork escapement, halftone newsprint, and crimson pin light" width="100%" />
 
-<sub><em>One single Antigravity plugin uniting code-drawn films, Remotion product launches, Blender Python cinema, and documentary pipelines — zero files stripped, zero loose skills scattered outside the bundle.</em></sub>
+<sub><em>One cross-agent plugin for Antigravity, Claude Code, Codex, OpenCode, Gemini CLI, and any <code>SKILL.md</code> tool — uniting code-drawn films, Remotion launches, Blender Python cinema, and documentary pipelines with zero files stripped.</em></sub>
 
 </div>
 
@@ -258,20 +259,49 @@ Three.js real-geometry halftone newsprint cut-outs with scissor borders, torn ed
 
 ## Quick Start
 
-### 1 · Install as an Antigravity plugin
+Works natively with **Antigravity**, **Claude Code**, **OpenAI Codex CLI**, **OpenCode**, **Gemini CLI**, and any tool compatible with the open **Agent Skills** (`SKILL.md`) format (**Cursor**, **Windsurf**, **Cline**, **Copilot**, **Goose**, **Roo**, **Amp**, etc.) — all reading the single `skills/` tree with zero duplication.
+
+### Option 1 · One-command cross-agent installer (recommended)
+
+Clone once anywhere, then symlink (or `--copy`) into whichever tools you use:
 
 ```bash
-git clone https://github.com/fritzevan9555-svg/code-video-studio.git \
-  ~/.gemini/config/plugins/code-video-studio
+git clone https://github.com/fritzevan9555-svg/code-video-studio.git ~/code-video-studio
+cd ~/code-video-studio
+
+# Pick your agents (or use --all):
+./install.sh --antigravity --claude --codex --opencode --gemini --agents
+
+# Preview first / standalone copy:
+./install.sh --all --dry-run
+./install.sh --codex --opencode --copy
 ```
 
-> Antigravity discovers `plugin.json` and all 32 skills automatically under **Customizations → Plugins → Code Video Studio**. Zero loose files are placed in `~/.gemini/config/skills/`.
+**Windows (PowerShell):**
+```powershell
+git clone https://github.com/fritzevan9555-svg/code-video-studio.git $HOME\code-video-studio
+cd $HOME\code-video-studio
+.\install.ps1 -All        # creates junctions (use -Copy for standalone copies)
+```
 
-### 2 · Work inside a separate project folder
+### Option 2 · Native install per agent
+
+| Agent | Install / Native Manifest |
+| :--- | :--- |
+| **Antigravity** | `git clone https://github.com/fritzevan9555-svg/code-video-studio.git ~/.gemini/config/plugins/code-video-studio` *(uses `plugin.json`)* |
+| **Claude Code** | `claude plugin marketplace add fritzevan9555-svg/code-video-studio` then `claude plugin install code-video-studio@code-video-studio` *(uses `.claude-plugin/marketplace.json` + `.claude-plugin/plugin.json`)* |
+| **OpenAI Codex CLI** | `./install.sh --codex` (links into `~/.codex/skills/`) or reference `.codex-plugin/plugin.json` + root `AGENTS.md` |
+| **OpenCode** | `./install.sh --opencode` (links into `~/.config/opencode/skills/`) or `./install.sh --agents` (`~/.agents/skills/`, shared with Codex & Cursor) |
+| **Gemini CLI** | `gemini extensions install https://github.com/fritzevan9555-svg/code-video-studio` or `./install.sh --gemini` *(uses `gemini-extension.json`)* |
+| **Cursor / Windsurf / Cline / Copilot / etc.** | `npx skills add fritzevan9555-svg/code-video-studio` or `./install.sh --agents` *(uses standard `skills/<name>/SKILL.md` + `AGENTS.md`)* |
+
+> **Tip:** Prefer `--agents` if you want one single universal skill path (`~/.agents/skills/`) read by OpenCode, Codex, and compatible tools — avoiding duplicate installs per app. For single-plugin hosts (Antigravity, Claude Code, Gemini CLI), the whole repo mounts as **one plugin**.
+
+### Work inside a separate project folder
 
 Always copy the kit template or workspace you need (`skills/video-shotcraft/template/`, `skills/motion-lab/`, `skills/marketing-videos/`, `skills/cinematic-video/template/`, or run `skills/paper-collage-film/new.sh`) into your own project directory before running `npm install` or rendering — keep the installed plugin bundle clean.
 
-### 3 · Common local tool prerequisites (per kit)
+### Common local tool prerequisites (per kit)
 
 | Tool | Used by |
 | :--- | :--- |
@@ -310,6 +340,14 @@ Each kit enforces its own craft standards. This plugin keeps **no global `rules/
 ```text
 code-video-studio/
 ├── plugin.json                 # Antigravity plugin manifest (v1.0.0)
+├── gemini-extension.json       # Gemini CLI extension manifest
+├── AGENTS.md                   # Universal agent entry point (Codex, OpenCode, Cursor, etc.)
+├── install.sh / install.ps1    # Cross-agent installer (macOS/Linux/Git Bash + Windows)
+├── .claude-plugin/
+│   ├── plugin.json             # Claude Code plugin manifest
+│   └── marketplace.json        # Claude Code marketplace catalog
+├── .codex-plugin/
+│   └── plugin.json             # OpenAI Codex CLI plugin manifest
 ├── README.md                   # This visual guide
 ├── THIRD-PARTY-NOTICES.md      # Full source & license breakdown for all 10 kits
 ├── assets/

@@ -1,0 +1,22 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "code-video-studio",
+  "description": "Unified programmatic video and documentary studio bundling 10 complete kits and 32 skills.",
+  "owner": {
+    "name": "fritzevan9555-svg"
+  },
+  "plugins": [
+    {
+      "name": "code-video-studio",
+      "description": "10 complete video & documentary kits (32 skills): Every Frame is Code, Video Shotcraft, Marketing Videos, Cinematic Video, Video Motion Craft, Motion Lab, ESCAPEMENT (Blender Python), Big Wiz Documentary, Fern Style, and Paper Collage Film.",
+      "version": "1.0.0",
+      "author": {
+        "name": "fritzevan9555-svg",
+        "url": "https://github.com/fritzevan9555-svg"
+      },
+      "category": "media",
+      "source": "./",
+      "homepage": "https://github.com/fritzevan9555-svg/code-video-studio"
+    }
+  ]
+}
