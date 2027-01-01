@@ -1,6 +1,6 @@
 # Third-Party Notices
 
-This plugin aggregates 10 independent source packages. Original `LICENSE`, `NOTICE`, and `ATTRIBUTION` files are preserved verbatim inside each skill directory. Verify license compatibility (including separate licenses for Remotion, Mixkit, Freesound, ElevenLabs, Seedance, Nano Banana, etc.) before commercial redistribution.
+This plugin aggregates 12 independent source packages. Original `LICENSE`, `NOTICE`, and `ATTRIBUTION` files are preserved verbatim inside each skill directory. Verify license compatibility (including separate licenses for Remotion, Mixkit, Freesound, ElevenLabs, Seedance, Nano Banana, etc.) before commercial redistribution.
 
 | # | Skill Folder(s) | Source | License Status |
 |---|---|---|---|
@@ -14,3 +14,5 @@ This plugin aggregates 10 independent source packages. Original `LICENSE`, `NOTI
 | 8 | `skills/bigwiz-netflix-style-documentary/` | Google Drive archive `bigwiz-netflix-style-documentary.zip` (`https://drive.google.com/file/d/10-SJAJC8gZrb0DAiLDOZJJcbVX9gRHz3/view`) | **No `LICENSE` file included in archive.** Kept verbatim for personal use; verify redistribution rights with the author. |
 | 9 | `skills/fern-style/` | User-uploaded `fern-style-kit.zip` (by `@caesarscales`) | **No `LICENSE` file included in archive.** Textures in `assets/textures/` are CC0 / Public Domain and map data `assets/data/countries_50m.geojson` is Natural Earth Public Domain; see `skills/fern-style/assets/textures/CREDITS.txt`. |
 | 10 | `skills/paper-collage-film/` | Google Drive archive `paper-collage-film.zip` (`https://drive.google.com/file/d/1ry9T9gLaOjAL4oICkAeovnpW02IY5_Xv/view`, by `@Aygramm_` on X) | **No formal `LICENSE` file included.** `skills/paper-collage-film/README.md` permits using it for your own films (paid work included) and asks not to resell the skill itself. People A–G are public domain Agence Rol press photos via Wikimedia Commons; people H–S, hats, and hand are AI-generated; `three.module.js` is MIT. No music/SFX bundled. |
+| 11 | `skills/woodxbt-motion-studio/` | X Article by `@woodxbt`: *"How to Build a Motion Design Studio with Opus 5.6 (Full Guide)"* (`https://x.com/woodxbt/status/2135151437453631831`, Article ID `2135143098682601472`) | **No formal `LICENSE` file included in the article.** Public post and embedded starter snippets/diagrams archived with attribution for personal reference; verify redistribution rights with `@woodxbt` before redistributing publicly. |
+| 12 | `skills/glint/` | https://github.com/flxrnc/glint | MIT (`skills/glint/LICENSE`, Copyright (c) 2026 flxrnc). Vendored `three.js` in `skills/glint/engine/vendor/` carries its own MIT license (`skills/glint/engine/vendor/LICENSE`). |

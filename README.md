@@ -1,13 +1,13 @@
 <div align="center">
 
-<img src="assets/readme/title-header.svg" alt="Code Video Studio — 10 Complete Kits, 32 Skills, 1 Unified Plugin" width="100%" />
+<img src="assets/readme/title-header.svg" alt="Code Video Studio — 12 Complete Kits, 34 Skills, 1 Unified Plugin" width="100%" />
 
 <br />
 
 <p>
-  <img src="https://img.shields.io/badge/Kits-10%20Complete-f43f5e?style=flat-square&labelColor=0f172a" alt="10 Complete Kits" />
-  <img src="https://img.shields.io/badge/Skills-32%20Indexed-f97316?style=flat-square&labelColor=0f172a" alt="32 Skills" />
-  <img src="https://img.shields.io/badge/Files-2%2C401%20Intact-fbbf24?style=flat-square&labelColor=0f172a" alt="2,401 Files Intact" />
+  <img src="https://img.shields.io/badge/Kits-12%20Complete-f43f5e?style=flat-square&labelColor=0f172a" alt="12 Complete Kits" />
+  <img src="https://img.shields.io/badge/Skills-34%20Indexed-f97316?style=flat-square&labelColor=0f172a" alt="34 Skills" />
+  <img src="https://img.shields.io/badge/Files-2%2C485%20Intact-fbbf24?style=flat-square&labelColor=0f172a" alt="2,485 Files Intact" />
   <img src="https://img.shields.io/badge/Engines-Remotion%20%C2%B7%20Three.js%20%C2%B7%20Canvas%20%C2%B7%20Blender-38bdf8?style=flat-square&labelColor=0f172a" alt="Engines" />
   <img src="https://img.shields.io/badge/Agents-Antigravity%20%C2%B7%20Claude%20%C2%B7%20Codex%20%C2%B7%20OpenCode%20%C2%B7%20Gemini-a78bfa?style=flat-square&labelColor=0f172a" alt="Multi-Agent" />
   <img src="https://img.shields.io/badge/Visibility-Private%20Bundle-10b981?style=flat-square&labelColor=0f172a" alt="Private Bundle" />
@@ -17,8 +17,8 @@
   <strong>
     <a href="#visual-showcase">Showcase</a> ·
     <a href="#architecture">Architecture</a> ·
-    <a href="#the-10-included-kits">The 10 Kits</a> ·
-    <a href="#complete-32-skill-index">Skill Index</a> ·
+    <a href="#the-12-included-kits">The 12 Kits</a> ·
+    <a href="#complete-34-skill-index">Skill Index</a> ·
     <a href="#quick-start">Quick Start</a> ·
     <a href="#workflow-isolation-rules">Isolation Rules</a> ·
     <a href="#licenses--notices">Licenses</a>
@@ -39,10 +39,10 @@
 
 ## Why this bundle exists
 
-Programmatic video workflows are normally scattered across incompatible repos, zip archives, and conflicting system prompts. **Code Video Studio** consolidates **10 complete video & documentary kits** into **one clean plugin (`code-video-studio`)** with:
+Programmatic video workflows are normally scattered across incompatible repos, zip archives, and conflicting system prompts. **Code Video Studio** consolidates **12 complete video & documentary kits** into **one clean plugin (`code-video-studio`)** with:
 
 - **Zero details lost:** Every script, shot card, demo, template, example, font, texture, BGM asset, reference guide, test, and license file preserved intact (`.git/` histories excluded).
-- **One clean entry point:** A single [`code-video-studio`](skills/code-video-studio/SKILL.md) router maps every request to the right workflow — while all 32 skills remain directly discoverable inside the plugin.
+- **One clean entry point:** A single [`code-video-studio`](skills/code-video-studio/SKILL.md) router maps every request to the right workflow — while all 34 skills remain directly discoverable inside the plugin.
 - **Zero rule collisions:** There is intentionally no always-on global `rules/AGENTS.md`. Each kit's style mandates (banner formatting, em-dash policies, credit approval stops, motion laws) stay scoped inside its own `SKILL.md`.
 - **Private redistribution discipline:** Kept **private** because 4 bundled kits do not include an open-source redistribution license and `video-shotcraft` includes Mixkit BGM MP3s. See [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
 
@@ -179,6 +179,23 @@ Three.js real-geometry halftone newsprint cut-outs with scissor borders, torn ed
   <sub><em>Left:</em> <code>bigwiz-netflix-style-documentary</code> (continuous board camera, pinned cards &amp; precision red threads) &nbsp;·&nbsp; <em>Center:</em> <code>fern-style</code> (faceless crimson silhouettes &amp; pale stone statues) &nbsp;·&nbsp; <em>Right:</em> <code>cinematic-video</code>, <code>marketing-videos</code>, <code>motion-lab</code> &amp; <code>video-motion-craft</code> (code-driven Remotion, GSAP &amp; R3F systems)</em>
 </p>
 
+### 6 · 7-Agent Motion Design Studio & Glint — `woodxbt-motion-studio` + `glint`
+
+From `@woodxbt`'s Opus 5.6 motion design studio guide (`timing.json`, WebGL2 linear-light motion blur `render.py`, `numpy`-only `-14 LUFS` `score.py`, `check.py`, Blender 5.0 `mascot.py`, and 7-agent role definitions) paired with its MIT-licensed companion Three.js engine [`flxrnc/glint`](https://github.com/flxrnc/glint).
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="skills/woodxbt-motion-studio/assets/cover.jpg" alt="WoodXBT 7-Agent Motion Design Studio cover" width="100%" /><br />
+      <sub><strong><code>woodxbt-motion-studio</code></strong> — 7-agent pipeline, starter scripts &amp; 9 diagram plates</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="skills/glint/assets/promo.gif" alt="Glint launch film preview" width="100%" /><br />
+      <sub><strong><code>glint</code></strong> — physical materials, 5 stages, 16-subframe blur &amp; sound CLI</sub>
+    </td>
+  </tr>
+</table>
+
 <br />
 
 ---
@@ -193,7 +210,7 @@ Three.js real-geometry halftone newsprint cut-outs with scissor borders, torn ed
 
 ---
 
-## The 10 Included Kits
+## The 12 Included Kits
 
 | # | Kit & Upstream Source | Plugin Entry Skill | Key Capabilities | Source Files | License |
 | :-: | :--- | :--- | :--- | :-: | :--- |
@@ -207,6 +224,8 @@ Three.js real-geometry halftone newsprint cut-outs with scissor borders, torn ed
 | **8** | **Big Wiz Documentary**<br />Google Drive (`bigwiz-netflix-style-documentary.zip`) | [`bigwiz-netflix-style-documentary`](skills/bigwiz-netflix-style-documentary/SKILL.md) | Guided 4-stage Netflix-style evidence-board documentary (60s–20m), continuous camera, precision-anchored red marks, vintage 2D silent-film inserts, drone/SFX synth, `-14 LUFS` H.264/AAC | `9` | None included² |
 | **9** | **Fern-Style Kit**<br />`fern-style-kit.zip` (`@caesarscales`) | [`fern-style`](skills/fern-style/SKILL.md) | Faceless crimson silhouettes, pale sculpted statues, ~148 wpm calm narration, ElevenLabs + Nano Banana + Seedance prompt pack, Cairo/Pillow `cards.py`, `assemble.py`, CC0/PD textures + Natural Earth borders | `18` | None included² |
 | **10** | **Paper Collage Film**<br />Google Drive (`paper-collage-film.zip`, `@Aygramm_`) | [`paper-collage-film`](skills/paper-collage-film/SKILL.md) | 3D Three.js halftone newsprint cut-outs, 19 period figures (A–S) + loose hats + hand, Mona Lisa reference film, `collage.py`, `engine.js`, `vo.py`, `sound.py`, `cap.cjs`, `commons.py`, `mask.py`, `final.sh` | `56` | Custom README² |
+| **11** | **WoodXBT Motion Design Studio**<br />X Article ([`@woodxbt`](https://x.com/woodxbt/status/2135151437453631831)) | [`woodxbt-motion-studio`](skills/woodxbt-motion-studio/SKILL.md) | Complete Opus 5.6 7-agent guide, 9 diagram JPGs, verbatim `timing.json`/`film.html`/`render.py` (16-subframe linear-light motion blur)/`score.py` (7-instrument `-14 LUFS` numpy synth)/`mux.py`/`check.py`/Blender 5.0 `mascot.py`, `CLAUDE.md` + 7 agent definitions | `26` | None included² |
+| **12** | **Glint**<br />[`flxrnc/glint`](https://github.com/flxrnc/glint) | [`glint`](skills/glint/SKILL.md) | Three.js physical-material motion engine (glass, brass, porcelain, ice, wood, paper, felt), 5 stages, 1.5× 16-subframe blur/DOF, CLI (`doctor`/`new`/`still`/`preview`/`final`/`sound`/`mux`/`check`), loop/list/launch/ident formats, gallery stills & clips | `46` | MIT |
 
 <sub>¹ Mixkit BGM MP3s in `assets/audio/bgm/` carry their own Mixkit license terms. &nbsp; ² No formal OSI license file bundled; see [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).</sub>
 
@@ -214,10 +233,10 @@ Three.js real-geometry halftone newsprint cut-outs with scissor borders, torn ed
 
 ---
 
-## Complete 32-Skill Index
+## Complete 34-Skill Index
 
 <details>
-<summary><strong>Expand all 32 skills inside <code>skills/</code></strong></summary>
+<summary><strong>Expand all 34 skills inside <code>skills/</code></strong></summary>
 
 <br />
 
@@ -234,6 +253,8 @@ Three.js real-geometry halftone newsprint cut-outs with scissor borders, torn ed
 | **Big Wiz Documentary (1)** | [`bigwiz-netflix-style-documentary`](skills/bigwiz-netflix-style-documentary/SKILL.md) |
 | **Fern Style (1)** | [`fern-style`](skills/fern-style/SKILL.md) |
 | **Paper Collage Film (1)** | [`paper-collage-film`](skills/paper-collage-film/SKILL.md) |
+| **WoodXBT Motion Design Studio (1)** | [`woodxbt-motion-studio`](skills/woodxbt-motion-studio/SKILL.md) |
+| **Glint (1)** | [`glint`](skills/glint/SKILL.md) |
 
 </details>
 
@@ -251,6 +272,8 @@ Three.js real-geometry halftone newsprint cut-outs with scissor borders, torn ed
 | A 60s–20m Netflix-style evidence-board documentary with vintage 2D inserts | `bigwiz-netflix-style-documentary` |
 | A fern-style true-story documentary with red silhouettes & pale statues | `fern-style` |
 | A 3D halftone newsprint cut-out explainer with torn holes & hand rips | `paper-collage-film` |
+| A 7-agent Opus 5.6 motion design studio, 60 fps motion-blur loop, or Blender clay mascot | `woodxbt-motion-studio` |
+| A crafted single-object Three.js film with physical materials, 5 stages & CLI checks | `glint` |
 | Unsure which kit fits (or want to combine two) | `code-video-studio` |
 
 <br />
@@ -299,7 +322,7 @@ cd $HOME\code-video-studio
 
 ### Work inside a separate project folder
 
-Always copy the kit template or workspace you need (`skills/video-shotcraft/template/`, `skills/motion-lab/`, `skills/marketing-videos/`, `skills/cinematic-video/template/`, or run `skills/paper-collage-film/new.sh`) into your own project directory before running `npm install` or rendering — keep the installed plugin bundle clean.
+Always copy the kit template or workspace you need (`skills/video-shotcraft/template/`, `skills/motion-lab/`, `skills/marketing-videos/`, `skills/cinematic-video/template/`, `skills/woodxbt-motion-studio/starter/`, or run `skills/paper-collage-film/new.sh` / `skills/glint/scripts/glint.py new`) into your own project directory before running `npm install` or rendering — keep the installed plugin bundle clean.
 
 ### Common local tool prerequisites (per kit)
 
@@ -307,9 +330,9 @@ Always copy the kit template or workspace you need (`skills/video-shotcraft/temp
 | :--- | :--- |
 | **Node.js 20+** | Remotion kits, `motion-kit`, `video-shotcraft`, `motion-lab`, `marketing-videos`, `paper-collage-film` |
 | **FFmpeg / ffprobe** (full build) | All render, mux, beat-sync, loudness (`-14 LUFS`), and `video-analyze` / `video-motion-craft` scripts |
-| **Python 3.10+** (`numpy`, `pillow`, etc.) | `cinematic-video` score/QA, `bigwiz`, `fern-style` (`cairocffi`, `faster-whisper`), `paper-collage-film` (`scipy`, `opencv-python`, `rembg`, `onnxruntime`) |
-| **Playwright / Chromium** | `motion-kit`, `video-shotcraft` captures, `paper-collage-film` frame capture |
-| **Blender 5.2** | `escapement-blender-film` |
+| **Python 3.10+** (`numpy`, `pillow`, etc.) | `cinematic-video` score/QA, `bigwiz`, `fern-style` (`cairocffi`, `faster-whisper`), `paper-collage-film` (`scipy`, `opencv-python`, `rembg`, `onnxruntime`), `woodxbt-motion-studio` & `glint` (`playwright`, `imageio-ffmpeg`) |
+| **Playwright / Chromium** | `motion-kit`, `video-shotcraft` captures, `paper-collage-film` frame capture, `woodxbt-motion-studio`, `glint` |
+| **Blender 5.0 / 5.2** | `woodxbt-motion-studio` (`mascot.py`), `escapement-blender-film` |
 | **cmake + C/C++ compiler** | Optional `whisper.cpp` build for `motion-lab`'s `video-transcribe` |
 
 <br />
@@ -330,6 +353,8 @@ Each kit enforces its own craft standards. This plugin keeps **no global `rules/
 | `video-motion-craft` | 12 non-negotiable motion laws (no linear easing, multi-property entrances, stagger, 5 layers, Ken Burns, deterministic PRNG, clean-plate capture) |
 | `cinematic-video` | `timeline.json` as single source of truth; fact-check up to today's date; `qa.mjs` must hit `FAILS 0 / N` + contact-sheet eye pass |
 | `motion-kit` | Follow `00-agent-brief.md` (`draw(ctx, t)`, plan as data first, draft iteration, contact sheet + still inspection) |
+| `woodxbt-motion-studio` | Deterministic `window.renderAt(t)` + `timing.json` clock; 7 single-owner roles; 3 light options before animation; draft `--sub 4` before `--sub 16`; `check.py` gate & independent reviewer table |
+| `glint` | One hero object (55–70% height), physical materials, frame-0 hook, empty `CONFLICTS`, 1.5× 16-subframe blur, `window.EVENTS` `-14 LUFS` sound, on-screen copy ban list |
 
 <br />
 
@@ -339,7 +364,7 @@ Each kit enforces its own craft standards. This plugin keeps **no global `rules/
 
 ```text
 code-video-studio/
-├── plugin.json                 # Antigravity plugin manifest (v1.0.0)
+├── plugin.json                 # Antigravity plugin manifest (v1.1.0)
 ├── gemini-extension.json       # Gemini CLI extension manifest
 ├── AGENTS.md                   # Universal agent entry point (Codex, OpenCode, Cursor, etc.)
 ├── install.sh / install.ps1    # Cross-agent installer (macOS/Linux/Git Bash + Windows)
@@ -349,11 +374,11 @@ code-video-studio/
 ├── .codex-plugin/
 │   └── plugin.json             # OpenAI Codex CLI plugin manifest
 ├── README.md                   # This visual guide
-├── THIRD-PARTY-NOTICES.md      # Full source & license breakdown for all 10 kits
+├── THIRD-PARTY-NOTICES.md      # Full source & license breakdown for all 12 kits
 ├── assets/
 │   ├── logo.svg                # Plugin icon (256×256 SVG)
 │   └── readme/                 # Hero banner, triptych & vector architecture diagrams
-└── skills/                     # All 32 skills (0 loose skills outside this folder)
+└── skills/                     # All 34 skills (0 loose skills outside this folder)
     ├── code-video-studio/      # Master router SKILL.md
     ├── motion-kit/             # kiselas/every-frame-is-code
     ├── video-shotcraft/        # Vincentwei1021/video-shotcraft (preserves demosrc -> ../demos)
@@ -364,7 +389,9 @@ code-video-studio/
     ├── escapement-blender-film/# Leonxlnx/escapement (+ wrapper SKILL.md)
     ├── bigwiz-netflix-style-documentary/
     ├── fern-style/
-    └── paper-collage-film/
+    ├── paper-collage-film/
+    ├── woodxbt-motion-studio/  # @woodxbt X Article 2135151437453631831 (+ starter & 9 diagrams)
+    └── glint/                  # flxrnc/glint (complete MIT repo, .git excluded)
 ```
 
 **Minor packaging adjustments (zero source content removed):**
@@ -373,6 +400,8 @@ code-video-studio/
 - The 21 promoted sub-skills from `marketing-videos/.claude/skills/` and `motion-lab/.claude/skills/` include a 1-line blockquote pointer to `../marketing-videos/` or `../motion-lab/` for repo-root files; the original `.claude/skills/` trees remain intact inside those workspace folders.
 - `skills/paper-collage-film/SKILL.md`: added a 1-line blockquote pointer noting `new.sh` lives inside this plugin skill folder.
 - `skills/video-shotcraft/workbench/demosrc` symlink (`-> ../demos`) is preserved intact.
+- `skills/woodxbt-motion-studio/`: `starter/` files are verbatim from `@woodxbt`'s X Article; `CLAUDE.md` and the 6 non-reviewer `.claude/agents/*.md` files are authored directly from the article's exact setup specification (`reviewer.md` is verbatim). The 3 X-hosted demo videos are linked in `GUIDE.md` rather than bundled.
+- `skills/glint/`: upstream `skills/glint/*` contents are placed at the skill root alongside upstream `LICENSE`, `README.md`, and `assets/` so every relative link resolves intact (`.git/` excluded).
 
 <br />
 
@@ -386,5 +415,5 @@ See **[THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md)** for the full per-kit at
 
 <div align="center">
   <br />
-  <sub>Crafted as one clean, zero-loss studio bundle · <strong>Code Video Studio v1.0.0</strong></sub>
+  <sub>Crafted as one clean, zero-loss studio bundle · <strong>Code Video Studio v1.1.0</strong></sub>
 </div>

@@ -1,12 +1,12 @@
 # Code Video Studio — Agent Entry Point
 
-This repository is a single, cross-agent plugin bundling **10 complete programmatic video and documentary kits** as **32 skills** under `skills/` (zero files stripped). It works natively with **Antigravity**, **Claude Code**, **OpenAI Codex CLI**, **OpenCode**, **Gemini CLI**, and any tool following the open **Agent Skills** (`SKILL.md`) standard (Cursor, Windsurf, Cline, Copilot, Goose, Roo, Amp, etc.).
+This repository is a single, cross-agent plugin bundling **12 complete programmatic video and documentary kits** as **34 skills** under `skills/` (zero files stripped). It works natively with **Antigravity**, **Claude Code**, **OpenAI Codex CLI**, **OpenCode**, **Gemini CLI**, and any tool following the open **Agent Skills** (`SKILL.md`) standard (Cursor, Windsurf, Cline, Copilot, Goose, Roo, Amp, etc.).
 
 ## How to start
 
 1. Read [`skills/code-video-studio/SKILL.md`](skills/code-video-studio/SKILL.md) first when routing across kits or combining workflows.
 2. Load only the specific skill(s) needed for the task inside `skills/<skill-name>/SKILL.md`.
-3. Never modify files inside the installed plugin bundle when building a user's video — copy the relevant template/workspace (e.g., `skills/video-shotcraft/template/`, `skills/motion-lab/`, `skills/marketing-videos/`, `skills/cinematic-video/template/`, or run `skills/paper-collage-film/new.sh`) into a separate project directory.
+3. Never modify files inside the installed plugin bundle when building a user's video — copy the relevant template/workspace (e.g., `skills/video-shotcraft/template/`, `skills/motion-lab/`, `skills/marketing-videos/`, `skills/cinematic-video/template/`, `skills/woodxbt-motion-studio/starter/`, or run `skills/paper-collage-film/new.sh` / `skills/glint/scripts/glint.py new`) into a separate project directory.
 
 ## Important isolation rule
 
@@ -24,5 +24,7 @@ Each bundled kit defines its own style, copy, credit-approval, and QA rules (som
 - **Netflix-style evidence-board documentary (60s–20m):** `skills/bigwiz-netflix-style-documentary/SKILL.md`
 - **Fern-style silhouette & pale-statue documentary (~148 wpm):** `skills/fern-style/SKILL.md`
 - **3D Three.js paper-collage explainer film:** `skills/paper-collage-film/SKILL.md`
+- **7-agent Motion Design Studio kit (`@woodxbt` Opus 5.6 guide + starter scripts + Blender mascot):** `skills/woodxbt-motion-studio/SKILL.md`
+- **Three.js physical-material motion engine & CLI (`flxrnc/glint`):** `skills/glint/SKILL.md`
 
 See [`README.md`](README.md) for visual previews and installation commands, and [`THIRD-PARTY-NOTICES.md`](THIRD-PARTY-NOTICES.md) for upstream source licenses.

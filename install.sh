@@ -25,7 +25,7 @@ Targets (pick one or more):
 
 Options:
   --copy          Copy files instead of symlinking back to this repo
-  --link          Symlink back to this repo (default; avoids duplicating 112 MB)
+  --link          Symlink back to this repo (default; avoids duplicating 130 MB)
   --router-only   For --codex/--opencode/--agents, expose only the code-video-studio router skill
   --dry-run       Print actions without modifying anything
   -h, --help      Show this help

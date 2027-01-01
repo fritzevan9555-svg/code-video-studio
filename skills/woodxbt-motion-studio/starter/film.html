@@ -1,0 +1,76 @@
+<!doctype html>
+<meta charset="utf-8">
+<style>html,body{margin:0;background:#222} canvas{display:block;width:100vw;height:auto}</style>
+<canvas id="film" width="1920" height="1080"></canvas>
+<script>
+// THE CONTRACT with render.py
+//   1. everything is drawn on <canvas id="film">
+//   2. window.renderAt(t) draws the picture for second t. Same t, same picture, in any order.
+//   3. window.READY becomes true when data and fonts are loaded.
+// So: no Math.random, no Date, no requestAnimationFrame state, no CSS animation.
+const cv = document.getElementById('film'), g = cv.getContext('2d');
+let T = null;                                   // timing.json, the master clock
+
+// ---- helpers -------------------------------------------------------------------------
+const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+const mix = (a, b, k) => a + (b - a) * k;
+const prog = (t, a, b) => clamp((t - a) / (b - a));          // 0..1 between two times
+const easeIn = x => x * x * x;
+const easeOut = x => 1 - (1 - x) ** 3;
+const easeInOut = x => x < .5 ? 4 * x ** 3 : 1 - (2 - 2 * x) ** 3 / 2;
+// Spring from 0 to 1. s = seconds since the start, hz = speed, z = damping: lower = more bounce.
+function spring(s, hz = 2.5, z = .5) {
+  if (s <= 0) return 0;
+  const w = 2 * Math.PI * hz;
+  if (z >= 1) return 1 - Math.exp(-w * s) * (1 + w * s);      // no bounce
+  const d = w * Math.sqrt(1 - z * z);
+  return 1 - Math.exp(-z * w * s) * (Math.cos(d * s) + z * w / d * Math.sin(d * s));
+}
+// Ring after a hit: starts at 0, swings, dies. Add it to a position or a scale.
+const ring = (s, hz = 5, k = 9) => s <= 0 ? 0 : Math.exp(-k * s) * Math.sin(2 * Math.PI * hz * s);
+// Seeded random: rnd(7) is always the same number.
+function rnd(i) {
+  let x = Math.imul(i + 1, 0x9E3779B1); x ^= x >>> 15; x = Math.imul(x, 0x85EBCA6B);
+  x ^= x >>> 13; return (x >>> 0) / 4294967296;
+}
+// Event times come from timing.json, never typed here.
+const times = name => T.events.filter(e => e.name === name).map(e => e.t);
+// Seconds since the last event of this name. The film is a loop, so it wraps around.
+const since = (name, t) => Math.min(...times(name).map(e => (t - e + 2 * T.duration) % T.duration));
+
+// ---- the film: replace this part ---------------------------------------------------
+window.renderAt = function (t) {
+  t = (t + T.duration) % T.duration;
+  const hits = times('bounce'), n = hits.length, s = since('bounce', t);
+  const i = hits.findLastIndex(h => h <= t), gap = T.duration / n, p = s / gap;
+  g.fillStyle = '#F4EFE6'; g.fillRect(0, 0, 1920, 1080);
+  g.lineCap = g.lineJoin = 'round';
+  // the ball: x is linear, y is a parabola, squash comes from speed and from the hit
+  const x0 = i % 2 ? 1360 : 560, x1 = i % 2 ? 560 : 1360, x = mix(x0, x1, p);
+  const y = 800 - 520 * 4 * p * (1 - p), v = Math.abs(1 - 2 * p);
+  // the ground is a string: it dips where the ball lands and rings
+  g.strokeStyle = '#D97757'; g.lineWidth = 30; g.beginPath();
+  for (let X = 260; X <= 1660; X += 10)
+    g.lineTo(X, 875 + 70 * ring(s, 4, 7) * Math.exp(-(((X - x0) / 170) ** 2)));
+  g.stroke();
+  const st = 1 + .16 * v ** 3 - .45 * Math.exp(-s * 28) - .3 * Math.exp(-(gap - s) * 60);
+  g.save(); g.translate(x, y); g.rotate((x1 > x0 ? 1 : -1) * (p - .5) * -.5);
+  g.fillStyle = '#2A2621'; g.beginPath(); g.ellipse(0, 60 - 60 * st, 60 / Math.sqrt(st), 60 * st, 0, 0, 7);
+  g.fill(); g.restore();
+  // four sparks per hit: seeded, so they are the same in every render
+  g.strokeStyle = '#2A2621'; g.lineWidth = 9;
+  for (let k = 0; k < 4 && s < .3; k++) {
+    const a = -Math.PI * (.12 + .76 * (k + .6 * rnd(i * 4 + k)) / 4), q = s / .3;
+    const r0 = 90 + 110 * easeOut(q), r1 = r0 + 46 * (1 - q);
+    g.beginPath(); g.moveTo(x0 + r0 * Math.cos(a), 850 + r0 * Math.sin(a));
+    g.lineTo(x0 + r1 * Math.cos(a), 850 + r1 * Math.sin(a)); g.stroke();
+  }
+};
+
+// ---- boot: render.py drives time; opened by hand in a browser, it plays ------------------
+fetch('timing.json').then(r => r.json()).then(async j => {
+  T = j; await document.fonts.ready; renderAt(0); window.READY = true;
+  if (!location.search.includes('render'))
+    (function loop(ms) { renderAt((ms / 1000) % T.duration); requestAnimationFrame(loop); })(0);
+});
+</script>
