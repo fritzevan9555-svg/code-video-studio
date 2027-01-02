@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="1200" height="220" role="img" aria-label="Code Video Studio: 12 Complete Kits, 34 Skills, 1 Unified Plugin">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="1200" height="220" role="img" aria-label="Code Video Studio: 13 Complete Kits, 35 Skills, 1 Unified Plugin">
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#090d16"/>
@@ -72,12 +72,12 @@
   <!-- KPI pill strip (right side) -->
   <g transform="translate(888, 60)">
     <rect x="0" y="0" width="246" height="100" rx="14" fill="#0b1120" fill-opacity="0.82" stroke="#1e293b" stroke-width="1.2"/>
-    <text x="26" y="39" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="28" font-weight="800" fill="#f8fafc">12</text>
+    <text x="26" y="39" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="28" font-weight="800" fill="#f8fafc">13</text>
     <text x="26" y="57" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" letter-spacing="1" fill="#64748b">KITS</text>
 
     <line x1="84" y1="22" x2="84" y2="78" stroke="#1e293b" stroke-width="1.2"/>
 
-    <text x="106" y="39" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="28" font-weight="800" fill="#fb7185">34</text>
+    <text x="106" y="39" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="28" font-weight="800" fill="#fb7185">35</text>
     <text x="106" y="57" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" letter-spacing="1" fill="#64748b">SKILLS</text>
 
     <line x1="168" y1="22" x2="168" y2="78" stroke="#1e293b" stroke-width="1.2"/>
@@ -87,7 +87,7 @@
 
     <rect x="26" y="72" width="194" height="5" rx="2.5" fill="#1e293b"/>
     <rect x="26" y="72" width="194" height="5" rx="2.5" fill="url(#accent)" opacity="0.9"/>
-    <text x="26" y="90" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" fill="#64748b">2,485 FILES · ZERO DETAILS DROPPED</text>
+    <text x="26" y="90" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" fill="#64748b">2,587 FILES · ZERO DETAILS DROPPED</text>
   </g>
 
   <!-- Accent bottom bar -->

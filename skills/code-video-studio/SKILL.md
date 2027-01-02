@@ -1,11 +1,11 @@
 ---
 name: code-video-studio
-description: Master router for the unified Code Video Studio plugin combining 12 complete video-making kits (Every Frame is Code, Video Shotcraft, Marketing Videos, Cinematic Video, Video Motion Craft, Motion Lab, ESCAPEMENT Blender Python, Big Wiz Netflix-style evidence-board documentary, Fern-style documentary, Paper Collage Film, WoodXBT 7-Agent Motion Design Studio, and Glint). Use when the user wants to make, edit, animate, score, transcribe, or render any programmatic video or documentary and hasn't named a specific sub-skill, or wants to compare/combine workflows across these 12 kits.
+description: Master router for the unified Code Video Studio plugin combining 13 complete video-making kits (Every Frame is Code, Video Shotcraft, Marketing Videos, Cinematic Video, Video Motion Craft, Motion Lab, ESCAPEMENT Blender Python, Big Wiz Netflix-style evidence-board documentary, Fern-style documentary, Paper Collage Film, WoodXBT 7-Agent Motion Design Studio, Glint, and Three.js Cinematic Scenes). Use when the user wants to make, edit, animate, score, transcribe, or render any programmatic video or documentary and hasn't named a specific sub-skill, or wants to compare/combine workflows across these 13 kits.
 ---
 
 # Code Video Studio (Master Router)
 
-All 12 source kits are bundled inside this single plugin with zero files stripped. Read this router to pick the right workflow(s), then open the specific sibling skill's `SKILL.md` (and its own `references/`, `scripts/`, `template/`, `examples/`).
+All 13 source kits are bundled inside this single plugin with zero files stripped. Read this router to pick the right workflow(s), then open the specific sibling skill's `SKILL.md` (and its own `references/`, `scripts/`, `template/`, `examples/`).
 
 ## Which skill to use
 
@@ -23,8 +23,9 @@ All 12 source kits are bundled inside this single plugin with zero files strippe
 | Real 3D paper-collage explainer film in Three.js (halftone newsprint cut-outs with scissor borders, torn edges, shadows, lens blur, hand rip, camera diving through holes, ransom-note words, one-take VO, Mona Lisa reference, 1080p60) | [`paper-collage-film`](../paper-collage-film/SKILL.md) | `paper-collage-film.zip` |
 | 7-agent Motion Design Studio kit (`@woodxbt` Opus 5.6 guide): deterministic `renderAt(t)` starter, `timing.json`, WebGL2 linear-light motion-blur `render.py`, numpy 7-instrument `-14 LUFS` `score.py`, `mux.py`, `check.py`, Blender 5.0 `mascot.py`, `CLAUDE.md` + 7 agent definitions, prompts & worked examples | [`woodxbt-motion-studio`](../woodxbt-motion-studio/SKILL.md) | `@woodxbt` X Article `2135151437453631831` |
 | Single-object crafted Three.js motion films (glass/brass/porcelain/ice/wood/paper/felt), 5 lighting stages, 1.5× supersampled 16-subframe motion blur & DOF, CLI (`doctor`/`new`/`still`/`preview`/`final`/`sound`/`mux`/`check`), loop/list/launch/ident formats | [`glint`](../glint/SKILL.md) | `flxrnc/glint` |
+| Reference-image-to-real-time cinematic Three.js scenes & trailers (cine-lens post chain, golden-hour transmittance, volumetric clouds & cloud sea, god rays, weathered hero materials, shots cut to music, AI-reference loop, offline 4K render, *Last Autumn on Earth* & *Last Harbor* full examples) | [`threejs-cinematic-scenes`](../threejs-cinematic-scenes/SKILL.md) | `michaelheina/threejs-cinematic-skill-for-agents` |
 
-## Complete skill index (34 skills inside this plugin)
+## Complete skill index (35 skills inside this plugin)
 
 - **Router:** `code-video-studio`
 - **Every Frame is Code:** `motion-kit`
@@ -39,6 +40,7 @@ All 12 source kits are bundled inside this single plugin with zero files strippe
 - **Paper Collage Film:** `paper-collage-film`
 - **WoodXBT Motion Design Studio:** `woodxbt-motion-studio`
 - **Glint:** `glint`
+- **Three.js Cinematic Scenes:** `threejs-cinematic-scenes`
 
 ## Workflow isolation rules (important)
 
@@ -54,6 +56,7 @@ Each source kit has its own style/process rules that can conflict if applied glo
 - `paper-collage-film`: enforces user approval on script, look test, and storyboard/costs before spending credits, one visual idea + one colour hero, archival material first, no plain cuts, and 15 fps stop-motion pieces against a smooth camera.
 - `woodxbt-motion-studio`: enforces deterministic `window.renderAt(t)` driven solely by `timing.json`, single-owner file boundaries across 7 agents, 3 lighting options before animation, draft `--sub 4` before `--sub 16` final, hit sync at `event + 1 frame`, and independent reviewer table (max 7 rows).
 - `glint`: enforces one hero object (55–70% height) with physical materials, material WOW + frame-0 hook, `CONFLICTS` empty, 16 subframes at 1.5× supersampling, `window.EVENTS`-driven `-14 LUFS` sound, and its on-screen ban list (no containers/plaques/eyebrows/em dashes in copy).
+- `threejs-cinematic-scenes`: enforces look-before-you-claim (headless Chrome + SwiftShader check frames after every change), version snapshots in `versions/vN/` (never overwrite approved versions), before/after labelled crops, full cine-lens post chain on day one, every animation as a pure function of trailer time `T`, stepped motion-sequence verification (not stills alone), and showing the final video before publishing.
 
 ## Combining kits cleanly
 

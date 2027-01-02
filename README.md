@@ -1,13 +1,13 @@
 <div align="center">
 
-<img src="assets/readme/title-header.svg" alt="Code Video Studio — 12 Complete Kits, 34 Skills, 1 Unified Plugin" width="100%" />
+<img src="assets/readme/title-header.svg" alt="Code Video Studio — 13 Complete Kits, 35 Skills, 1 Unified Plugin" width="100%" />
 
 <br />
 
 <p>
-  <img src="https://img.shields.io/badge/Kits-12%20Complete-f43f5e?style=flat-square&labelColor=0f172a" alt="12 Complete Kits" />
-  <img src="https://img.shields.io/badge/Skills-34%20Indexed-f97316?style=flat-square&labelColor=0f172a" alt="34 Skills" />
-  <img src="https://img.shields.io/badge/Files-2%2C485%20Intact-fbbf24?style=flat-square&labelColor=0f172a" alt="2,485 Files Intact" />
+  <img src="https://img.shields.io/badge/Kits-13%20Complete-f43f5e?style=flat-square&labelColor=0f172a" alt="13 Complete Kits" />
+  <img src="https://img.shields.io/badge/Skills-35%20Indexed-f97316?style=flat-square&labelColor=0f172a" alt="35 Skills" />
+  <img src="https://img.shields.io/badge/Files-2%2C587%20Intact-fbbf24?style=flat-square&labelColor=0f172a" alt="2,587 Files Intact" />
   <img src="https://img.shields.io/badge/Engines-Remotion%20%C2%B7%20Three.js%20%C2%B7%20Canvas%20%C2%B7%20Blender-38bdf8?style=flat-square&labelColor=0f172a" alt="Engines" />
   <img src="https://img.shields.io/badge/Agents-Antigravity%20%C2%B7%20Claude%20%C2%B7%20Codex%20%C2%B7%20OpenCode%20%C2%B7%20Gemini-a78bfa?style=flat-square&labelColor=0f172a" alt="Multi-Agent" />
   <img src="https://img.shields.io/badge/Visibility-Private%20Bundle-10b981?style=flat-square&labelColor=0f172a" alt="Private Bundle" />
@@ -17,8 +17,8 @@
   <strong>
     <a href="#visual-showcase">Showcase</a> ·
     <a href="#architecture">Architecture</a> ·
-    <a href="#the-12-included-kits">The 12 Kits</a> ·
-    <a href="#complete-34-skill-index">Skill Index</a> ·
+    <a href="#the-13-included-kits">The 13 Kits</a> ·
+    <a href="#complete-35-skill-index">Skill Index</a> ·
     <a href="#quick-start">Quick Start</a> ·
     <a href="#workflow-isolation-rules">Isolation Rules</a> ·
     <a href="#licenses--notices">Licenses</a>
@@ -39,10 +39,10 @@
 
 ## Why this bundle exists
 
-Programmatic video workflows are normally scattered across incompatible repos, zip archives, and conflicting system prompts. **Code Video Studio** consolidates **12 complete video & documentary kits** into **one clean plugin (`code-video-studio`)** with:
+Programmatic video workflows are normally scattered across incompatible repos, zip archives, and conflicting system prompts. **Code Video Studio** consolidates **13 complete video & documentary kits** into **one clean plugin (`code-video-studio`)** with:
 
 - **Zero details lost:** Every script, shot card, demo, template, example, font, texture, BGM asset, reference guide, test, and license file preserved intact (`.git/` histories excluded).
-- **One clean entry point:** A single [`code-video-studio`](skills/code-video-studio/SKILL.md) router maps every request to the right workflow — while all 34 skills remain directly discoverable inside the plugin.
+- **One clean entry point:** A single [`code-video-studio`](skills/code-video-studio/SKILL.md) router maps every request to the right workflow — while all 35 skills remain directly discoverable inside the plugin.
 - **Zero rule collisions:** There is intentionally no always-on global `rules/AGENTS.md`. Each kit's style mandates (banner formatting, em-dash policies, credit approval stops, motion laws) stay scoped inside its own `SKILL.md`.
 - **Private redistribution discipline:** Kept **private** because 4 bundled kits do not include an open-source redistribution license and `video-shotcraft` includes Mixkit BGM MP3s. See [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
 
@@ -198,6 +198,25 @@ From `@woodxbt`'s Opus 5.6 motion design studio guide (`timing.json`, WebGL2 lin
 
 <br />
 
+### 7 · Real-Time Cinematic Three.js Scenes — `threejs-cinematic-scenes`
+
+Turn a reference image into a real-time cinematic Three.js scene or trailer via [`michaelheina/threejs-cinematic-skill-for-agents`](https://github.com/michaelheina/threejs-cinematic-skill-for-agents) — full film-lens post chain (MSAA, SAO, volumetric in-scattering, oval anamorphic bokeh, depth-aware motion blur, streaks, god rays, Hable split-tone grade), golden-hour transmittance, volumetric clouds & cloud sea, AI-reference loop, headless Playwright verification, offline 4K render, plus the complete *Last Autumn on Earth* and *Last Harbor* trailers.
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="skills/threejs-cinematic-scenes/docs/images/hero.jpg" alt="Last Autumn on Earth real-time Three.js daylight trailer" width="100%" /><br />
+      <sub><strong><em>Last Autumn on Earth</em></strong> — 12-shot daylight trailer, volumetric clouds &amp; god rays</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="skills/threejs-cinematic-scenes/docs/images/last-harbor-hero.jpg" alt="Last Harbor real-time Three.js night cloud-sea trailer" width="100%" /><br />
+      <sub><strong><em>Last Harbor</em></strong> — 10-shot night trailer, cloud sea &amp; measurement-matched grade</sub>
+    </td>
+  </tr>
+</table>
+
+<br />
+
 ---
 
 ## Architecture
@@ -210,7 +229,7 @@ From `@woodxbt`'s Opus 5.6 motion design studio guide (`timing.json`, WebGL2 lin
 
 ---
 
-## The 12 Included Kits
+## The 13 Included Kits
 
 | # | Kit & Upstream Source | Plugin Entry Skill | Key Capabilities | Source Files | License |
 | :-: | :--- | :--- | :--- | :-: | :--- |
@@ -226,6 +245,7 @@ From `@woodxbt`'s Opus 5.6 motion design studio guide (`timing.json`, WebGL2 lin
 | **10** | **Paper Collage Film**<br />Google Drive (`paper-collage-film.zip`, `@Aygramm_`) | [`paper-collage-film`](skills/paper-collage-film/SKILL.md) | 3D Three.js halftone newsprint cut-outs, 19 period figures (A–S) + loose hats + hand, Mona Lisa reference film, `collage.py`, `engine.js`, `vo.py`, `sound.py`, `cap.cjs`, `commons.py`, `mask.py`, `final.sh` | `56` | Custom README² |
 | **11** | **WoodXBT Motion Design Studio**<br />X Article ([`@woodxbt`](https://x.com/woodxbt/status/2135151437453631831)) | [`woodxbt-motion-studio`](skills/woodxbt-motion-studio/SKILL.md) | Complete Opus 5.6 7-agent guide, 9 diagram JPGs, verbatim `timing.json`/`film.html`/`render.py` (16-subframe linear-light motion blur)/`score.py` (7-instrument `-14 LUFS` numpy synth)/`mux.py`/`check.py`/Blender 5.0 `mascot.py`, `CLAUDE.md` + 7 agent definitions | `26` | None included² |
 | **12** | **Glint**<br />[`flxrnc/glint`](https://github.com/flxrnc/glint) | [`glint`](skills/glint/SKILL.md) | Three.js physical-material motion engine (glass, brass, porcelain, ice, wood, paper, felt), 5 stages, 1.5× 16-subframe blur/DOF, CLI (`doctor`/`new`/`still`/`preview`/`final`/`sound`/`mux`/`check`), loop/list/launch/ident formats, gallery stills & clips | `46` | MIT |
+| **13** | **Three.js Cinematic Scenes**<br />[`michaelheina/threejs-cinematic-skill-for-agents`](https://github.com/michaelheina/threejs-cinematic-skill-for-agents) | [`threejs-cinematic-scenes`](skills/threejs-cinematic-scenes/SKILL.md) | Reference-image-to-real-time cinematic Three.js scenes & trailers: 11 deep reference guides, cine-lens post chain, volumetric clouds/cloud sea, weathered hero shaders, AI-reference loop, Playwright test tools, offline 4K render, plus complete *Last Autumn on Earth* & *Last Harbor* source trailers | `102` | MIT |
 
 <sub>¹ Mixkit BGM MP3s in `assets/audio/bgm/` carry their own Mixkit license terms. &nbsp; ² No formal OSI license file bundled; see [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).</sub>
 
@@ -233,10 +253,10 @@ From `@woodxbt`'s Opus 5.6 motion design studio guide (`timing.json`, WebGL2 lin
 
 ---
 
-## Complete 34-Skill Index
+## Complete 35-Skill Index
 
 <details>
-<summary><strong>Expand all 34 skills inside <code>skills/</code></strong></summary>
+<summary><strong>Expand all 35 skills inside <code>skills/</code></strong></summary>
 
 <br />
 
@@ -255,6 +275,7 @@ From `@woodxbt`'s Opus 5.6 motion design studio guide (`timing.json`, WebGL2 lin
 | **Paper Collage Film (1)** | [`paper-collage-film`](skills/paper-collage-film/SKILL.md) |
 | **WoodXBT Motion Design Studio (1)** | [`woodxbt-motion-studio`](skills/woodxbt-motion-studio/SKILL.md) |
 | **Glint (1)** | [`glint`](skills/glint/SKILL.md) |
+| **Three.js Cinematic Scenes (1)** | [`threejs-cinematic-scenes`](skills/threejs-cinematic-scenes/SKILL.md) |
 
 </details>
 
@@ -274,6 +295,7 @@ From `@woodxbt`'s Opus 5.6 motion design studio guide (`timing.json`, WebGL2 lin
 | A 3D halftone newsprint cut-out explainer with torn holes & hand rips | `paper-collage-film` |
 | A 7-agent Opus 5.6 motion design studio, 60 fps motion-blur loop, or Blender clay mascot | `woodxbt-motion-studio` |
 | A crafted single-object Three.js film with physical materials, 5 stages & CLI checks | `glint` |
+| A reference image or concept art recreated as a real-time cinematic Three.js world or 4K trailer | `threejs-cinematic-scenes` |
 | Unsure which kit fits (or want to combine two) | `code-video-studio` |
 
 <br />
@@ -322,16 +344,16 @@ cd $HOME\code-video-studio
 
 ### Work inside a separate project folder
 
-Always copy the kit template or workspace you need (`skills/video-shotcraft/template/`, `skills/motion-lab/`, `skills/marketing-videos/`, `skills/cinematic-video/template/`, `skills/woodxbt-motion-studio/starter/`, or run `skills/paper-collage-film/new.sh` / `skills/glint/scripts/glint.py new`) into your own project directory before running `npm install` or rendering — keep the installed plugin bundle clean.
+Always copy the kit template or workspace you need (`skills/video-shotcraft/template/`, `skills/motion-lab/`, `skills/marketing-videos/`, `skills/cinematic-video/template/`, `skills/woodxbt-motion-studio/starter/`, `skills/threejs-cinematic-scenes/example/`, or run `skills/paper-collage-film/new.sh` / `skills/glint/scripts/glint.py new`) into your own project directory before running `npm install` or rendering — keep the installed plugin bundle clean.
 
 ### Common local tool prerequisites (per kit)
 
 | Tool | Used by |
 | :--- | :--- |
-| **Node.js 20+** | Remotion kits, `motion-kit`, `video-shotcraft`, `motion-lab`, `marketing-videos`, `paper-collage-film` |
-| **FFmpeg / ffprobe** (full build) | All render, mux, beat-sync, loudness (`-14 LUFS`), and `video-analyze` / `video-motion-craft` scripts |
-| **Python 3.10+** (`numpy`, `pillow`, etc.) | `cinematic-video` score/QA, `bigwiz`, `fern-style` (`cairocffi`, `faster-whisper`), `paper-collage-film` (`scipy`, `opencv-python`, `rembg`, `onnxruntime`), `woodxbt-motion-studio` & `glint` (`playwright`, `imageio-ffmpeg`) |
-| **Playwright / Chromium** | `motion-kit`, `video-shotcraft` captures, `paper-collage-film` frame capture, `woodxbt-motion-studio`, `glint` |
+| **Node.js 20+** | Remotion kits, `motion-kit`, `video-shotcraft`, `motion-lab`, `marketing-videos`, `paper-collage-film`, `threejs-cinematic-scenes` |
+| **FFmpeg / ffprobe** (full build) | All render, mux, beat-sync, loudness (`-14 LUFS`), and `video-analyze` / `video-motion-craft` / `threejs-cinematic-scenes` scripts |
+| **Python 3.10+** (`numpy`, `pillow`, etc.) | `cinematic-video` score/QA, `bigwiz`, `fern-style` (`cairocffi`, `faster-whisper`), `paper-collage-film` (`scipy`, `opencv-python`, `rembg`, `onnxruntime`), `woodxbt-motion-studio` & `glint` (`playwright`, `imageio-ffmpeg`), `threejs-cinematic-scenes` (`measure.py`, `mix.py`) |
+| **Playwright / Chromium** | `motion-kit`, `video-shotcraft` captures, `paper-collage-film` frame capture, `woodxbt-motion-studio`, `glint`, `threejs-cinematic-scenes` |
 | **Blender 5.0 / 5.2** | `woodxbt-motion-studio` (`mascot.py`), `escapement-blender-film` |
 | **cmake + C/C++ compiler** | Optional `whisper.cpp` build for `motion-lab`'s `video-transcribe` |
 
@@ -355,6 +377,7 @@ Each kit enforces its own craft standards. This plugin keeps **no global `rules/
 | `motion-kit` | Follow `00-agent-brief.md` (`draw(ctx, t)`, plan as data first, draft iteration, contact sheet + still inspection) |
 | `woodxbt-motion-studio` | Deterministic `window.renderAt(t)` + `timing.json` clock; 7 single-owner roles; 3 light options before animation; draft `--sub 4` before `--sub 16`; `check.py` gate & independent reviewer table |
 | `glint` | One hero object (55–70% height), physical materials, frame-0 hook, empty `CONFLICTS`, 1.5× 16-subframe blur, `window.EVENTS` `-14 LUFS` sound, on-screen copy ban list |
+| `threejs-cinematic-scenes` | Look before you claim (headless Chrome check frames after every change); snapshot `versions/vN/` before risky edits; before/after labelled crops; full post chain on day one; pure function of trailer time `T`; stepped motion-sequence checks; show final video before publishing |
 
 <br />
 
@@ -364,7 +387,7 @@ Each kit enforces its own craft standards. This plugin keeps **no global `rules/
 
 ```text
 code-video-studio/
-├── plugin.json                 # Antigravity plugin manifest (v1.1.0)
+├── plugin.json                 # Antigravity plugin manifest (v1.2.0)
 ├── gemini-extension.json       # Gemini CLI extension manifest
 ├── AGENTS.md                   # Universal agent entry point (Codex, OpenCode, Cursor, etc.)
 ├── install.sh / install.ps1    # Cross-agent installer (macOS/Linux/Git Bash + Windows)
@@ -374,11 +397,11 @@ code-video-studio/
 ├── .codex-plugin/
 │   └── plugin.json             # OpenAI Codex CLI plugin manifest
 ├── README.md                   # This visual guide
-├── THIRD-PARTY-NOTICES.md      # Full source & license breakdown for all 12 kits
+├── THIRD-PARTY-NOTICES.md      # Full source & license breakdown for all 13 kits
 ├── assets/
 │   ├── logo.svg                # Plugin icon (256×256 SVG)
 │   └── readme/                 # Hero banner, triptych & vector architecture diagrams
-└── skills/                     # All 34 skills (0 loose skills outside this folder)
+└── skills/                     # All 35 skills (0 loose skills outside this folder)
     ├── code-video-studio/      # Master router SKILL.md
     ├── motion-kit/             # kiselas/every-frame-is-code
     ├── video-shotcraft/        # Vincentwei1021/video-shotcraft (preserves demosrc -> ../demos)
@@ -391,17 +414,19 @@ code-video-studio/
     ├── fern-style/
     ├── paper-collage-film/
     ├── woodxbt-motion-studio/  # @woodxbt X Article 2135151437453631831 (+ starter & 9 diagrams)
-    └── glint/                  # flxrnc/glint (complete MIT repo, .git excluded)
+    ├── glint/                  # flxrnc/glint (complete MIT repo, .git excluded)
+    └── threejs-cinematic-scenes/ # michaelheina/threejs-cinematic-skill-for-agents (MIT, +2 full trailers)
 ```
 
 **Minor packaging adjustments (zero source content removed):**
-- `.git/` directories were excluded from the 7 cloned upstream repositories.
+- `.git/` directories were excluded from the 9 cloned upstream repositories.
 - `skills/bigwiz-netflix-style-documentary/SKILL.md`: removed only the verbatim duplicate YAML frontmatter block on lines 5–8.
 - The 21 promoted sub-skills from `marketing-videos/.claude/skills/` and `motion-lab/.claude/skills/` include a 1-line blockquote pointer to `../marketing-videos/` or `../motion-lab/` for repo-root files; the original `.claude/skills/` trees remain intact inside those workspace folders.
 - `skills/paper-collage-film/SKILL.md`: added a 1-line blockquote pointer noting `new.sh` lives inside this plugin skill folder.
 - `skills/video-shotcraft/workbench/demosrc` symlink (`-> ../demos`) is preserved intact.
 - `skills/woodxbt-motion-studio/`: `starter/` files are verbatim from `@woodxbt`'s X Article; `CLAUDE.md` and the 6 non-reviewer `.claude/agents/*.md` files are authored directly from the article's exact setup specification (`reviewer.md` is verbatim). The 3 X-hosted demo videos are linked in `GUIDE.md` rather than bundled.
 - `skills/glint/`: upstream `skills/glint/*` contents are placed at the skill root alongside upstream `LICENSE`, `README.md`, and `assets/` so every relative link resolves intact (`.git/` excluded).
+- `skills/threejs-cinematic-scenes/`: upstream `skills/threejs-cinematic-scenes/*` contents are placed at the skill root alongside upstream `LICENSE`, `README.md`, `AGENTS.md`, `CLAUDE.md`, `.gitignore`, `docs/`, and `example/` (*Last Autumn on Earth* and *Last Harbor*) so every relative link resolves intact (`.git/` excluded).
 
 <br />
 
@@ -415,5 +440,5 @@ See **[THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md)** for the full per-kit at
 
 <div align="center">
   <br />
-  <sub>Crafted as one clean, zero-loss studio bundle · <strong>Code Video Studio v1.1.0</strong></sub>
+  <sub>Crafted as one clean, zero-loss studio bundle · <strong>Code Video Studio v1.2.0</strong></sub>
 </div>

@@ -1,8 +1,8 @@
 {
   "name": "code-video-studio",
   "displayName": "Code Video Studio",
-  "version": "1.1.0",
-  "description": "Unified programmatic video and documentary studio combining 12 complete kits (34 skills): Every Frame is Code, Video Shotcraft, Marketing Videos, Cinematic Video, Video Motion Craft, Motion Lab, ESCAPEMENT (Blender Python), Big Wiz evidence-board documentary, Fern-style documentary, Paper Collage Film, WoodXBT 7-Agent Motion Design Studio, and Glint.",
+  "version": "1.2.0",
+  "description": "Unified programmatic video and documentary studio combining 13 complete kits (35 skills): Every Frame is Code, Video Shotcraft, Marketing Videos, Cinematic Video, Video Motion Craft, Motion Lab, ESCAPEMENT (Blender Python), Big Wiz evidence-board documentary, Fern-style documentary, Paper Collage Film, WoodXBT 7-Agent Motion Design Studio, Glint, and Three.js Cinematic Scenes.",
   "author": {
     "name": "fritzevan9555-svg",
     "url": "https://github.com/fritzevan9555-svg"
